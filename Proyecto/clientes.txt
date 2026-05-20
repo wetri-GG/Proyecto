@@ -1,0 +1,3 @@
+101;12345678X;M;juan.perez@gmail.com;Juan Pérez García;28001
+102;87654321Y;F;ana.martinez@yahoo.com;Ana Martínez Ruiz;41005
+103;87634321Y;F;ana.rp@yahoo.com;Ana Ruiz Perez;41006

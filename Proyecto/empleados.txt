@@ -1,0 +1,5 @@
+Pepe;1;1234;34543646Z;M;algo@gmail.com;Pepe villuela;333332
+admin;1;1234;34543646Z;F;admin@gmail.com;admin;333332
+admin2;2;1234;34543646E;M;alg2o@gmail.com;admin sin privilegios;333331
+admin2;2;1234;34543646E;M;alg2o@gmail.com;admin sin privilegios;333331
+Pepe;1;1234;34543646Z;M;algo@gmail.com;Pepe villuela;333332

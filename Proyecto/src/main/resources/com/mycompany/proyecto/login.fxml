@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="172.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.mycompany.proyecto.LoginController">
+   <children>
+      <Button layoutX="263.0" layoutY="123.0" mnemonicParsing="false" onAction="#Iniciar" text="Iniciar Sesion" />
+      <Button layoutX="534.0" layoutY="135.0" mnemonicParsing="false" onAction="#Salir" text="Salir" />
+      <PasswordField fx:id="CampoContra" layoutX="378.0" layoutY="81.0" />
+      <TextField fx:id="CampoUsu" layoutX="93.0" layoutY="81.0" />
+      <Label layoutX="306.0" layoutY="85.0" text="Contraseña:" />
+      <Label layoutX="36.0" layoutY="85.0" text="Usuario:" />
+      <ImageView fitHeight="55.0" fitWidth="69.0" layoutX="526.0" layoutY="14.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@Logo.png" />
+         </image>
+      </ImageView>
+   </children>
+</AnchorPane>

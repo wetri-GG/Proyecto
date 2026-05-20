@@ -1,0 +1,2 @@
+1;ale_mkt;11223344A;M;alejandro@empresa.com;Alejandro Parra;30001
+2;marta_ads;55667788B;F;marta.gomez@empresa.com;Marta Gómez;28002
